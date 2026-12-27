@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" role="img" aria-labelledby="title desc">
+  <title id="title">FitTrack — traça a tua evolução</title>
+  <desc id="desc">Ilustração animada de um haltere e de um gráfico de progressão, sem dados reais.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1b1529"/><stop offset="1" stop-color="#241b3d"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#9874f7"/><stop offset="1" stop-color="#e4d3ff"/></linearGradient>
+    <linearGradient id="area" x2="0" y2="1"><stop stop-color="#a78bfa" stop-opacity=".35"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".02"/></linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="230" rx="17"/></clipPath>
+  </defs>
+  <style>
+    .progress { stroke-dasharray:1; stroke-dashoffset:0; animation: trace 2.8s ease-in-out infinite alternate; }
+    .point { animation: appear 2.8s ease-in-out infinite alternate; }
+    .bar { animation: strength 2.8s ease-in-out infinite alternate; transform-box:fill-box; transform-origin:center bottom;}
+    .b2 {animation-delay:.2s} .b3 {animation-delay:.4s} .b4 {animation-delay:.6s}
+    @keyframes trace { 0%,12% { stroke-dashoffset:1; } 80%,100% { stroke-dashoffset:0; } }
+    @keyframes appear { 0%,45% { opacity:.2; } 86%,100% { opacity:1; } }
+    @keyframes strength { 0%,12% { transform:scaleY(.65); } 85%,100% { transform:scaleY(1); } }
+    @media(prefers-reduced-motion:reduce) { .progress,.point,.bar {animation:none} }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="232" fill="url(#bg)"/>
+    <g stroke="#bca7ff" stroke-opacity=".11"><path d="M644 49H1150M644 85H1150M644 121H1150M644 157H1150M644 193H1150"/></g>
+    <path d="M630 36V197" stroke="#a78bfa" stroke-opacity=".23"/>
+    <rect x="49" y="37" width="54" height="54" rx="14" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/>
+    <g transform="translate(59 46)" fill="none" stroke="#d8c4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17h17M4 10v14m6-18v22m15-22v22m6-18v14"/></g>
+    <text x="123" y="77" font-family="system-ui,sans-serif" font-size="43" font-weight="750" letter-spacing="-1.5" fill="#f5f1ff">FitTrack</text>
+    <text x="49" y="131" font-family="system-ui,sans-serif" font-size="27" fill="#e3d8fc">Regista. Treina. Evolui.</text>
+    <text x="50" y="174" font-family="system-ui,sans-serif" font-size="19" fill="#c4b5fd">Planeamento de treinos e histórico de progressão</text>
+    <g fill="#9273df" opacity=".29">
+      <rect class="bar" x="680" y="155" width="25" height="38" rx="5"/>
+      <rect class="bar b2" x="723" y="138" width="25" height="55" rx="5"/>
+      <rect class="bar b3" x="766" y="118" width="25" height="75" rx="5"/>
+      <rect class="bar b4" x="809" y="91" width="25" height="102" rx="5"/>
+    </g>
+    <path d="M866 164L908 148 949 157 993 111 1037 122 1081 78 1139 51V193H866Z" fill="url(#area)"/>
+    <path class="progress" d="M866 164L908 148 949 157 993 111 1037 122 1081 78 1139 51" pathLength="1" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="point" fill="#eee7ff"><circle cx="993" cy="111" r="4.5"/><circle cx="1081" cy="78" r="4.5"/><circle cx="1139" cy="51" r="6"/></g>
+  </g>
+  <rect x="1" y="1" width="1198" height="230" rx="17" fill="none" stroke="#b59aee" stroke-opacity=".35" stroke-width="2"/>
+</svg>
