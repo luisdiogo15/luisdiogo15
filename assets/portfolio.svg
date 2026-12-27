@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="title desc">
+<title id="title">Portefólio pessoal</title><desc id="desc">Ilustração conceptual da publicação de código Next.js através de compilação e deployment Vercel.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16151c"/><stop offset="1" stop-color="#392e4e"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#d2bff9" stop-opacity=".16"/><stop offset="1" stop-color="#d2bff9" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#d2bff9" stroke-opacity=".07"/></pattern>
+  <clipPath id="frame"><rect x="1" y="1" width="1198" height="234" rx="17"/></clipPath>
+</defs>
+<style>
+
+.deploy-stage { animation:stage 5.4s ease-in-out infinite backwards; } .d2{animation-delay:1.2s} .d3{animation-delay:2.4s}
+.deploy-flow { animation:deliver 5.4s ease-in-out infinite; } .f2{animation-delay:1.2s}
+@keyframes stage { 0%,12%{opacity:.45} 30%,87%{opacity:1} 100%{opacity:.45} }
+@keyframes deliver { 0%,17%,95%,100%{opacity:0;transform:translateX(0)} 20%{opacity:1;transform:translateX(0)} 42%{opacity:1;transform:translateX(24px)} 48%{opacity:0;transform:translateX(24px)} }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="236" fill="url(#bg)"/><ellipse cx="955" cy="110" rx="340" ry="215" fill="url(#glow)"/>
+  <rect x="612" width="588" height="236" fill="url(#grid)"/>
+  <path d="M610 28V208" stroke="#d2bff9" stroke-opacity=".24"/>
+  <rect x="43" y="34" width="43" height="4" rx="2" fill="#d2bff9"/>
+  <text x="42" y="94" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="42" font-weight="760" fill="#f2eef9" text-anchor="start">Portefólio pessoal</text>
+  <text x="43" y="142" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="550" fill="#e3dfeb" text-anchor="start">Código que chega ao público.</text>
+  <text x="43" y="190" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="600" fill="#d2bff9" text-anchor="start">Next.js · GitHub · Vercel</text>
+  <rect x="650" y="70" width="145" height="92" rx="12" fill="#282235" stroke="#7d6a9c"/><g class="deploy-stage d1"><circle cx="722" cy="91" r="5" fill="#d2bff9" /><text x="722" y="121" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#f1eafb" text-anchor="middle">Código</text><text x="722" y="144" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="550" fill="#c5b8df" text-anchor="middle">Next.js</text></g><path d="M795 117L829 117" fill="none" stroke="#9d87c6" stroke-width="2" stroke-linecap="round" /><circle class="deploy-flow f1" cx="801" cy="117" r="4" fill="#d2bff9"/><rect x="829" y="70" width="145" height="92" rx="12" fill="#282235" stroke="#7d6a9c"/><g class="deploy-stage d2"><circle cx="901" cy="91" r="5" fill="#d2bff9" /><text x="901" y="121" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#f1eafb" text-anchor="middle">Build</text><text x="901" y="144" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="550" fill="#c5b8df" text-anchor="middle">Compilar</text></g><path d="M974 117L1008 117" fill="none" stroke="#9d87c6" stroke-width="2" stroke-linecap="round" /><circle class="deploy-flow f2" cx="980" cy="117" r="4" fill="#d2bff9"/><rect x="1008" y="70" width="145" height="92" rx="12" fill="#282235" stroke="#7d6a9c"/><g class="deploy-stage d3"><circle cx="1080" cy="91" r="5" fill="#d2bff9" /><text x="1080" y="121" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#f1eafb" text-anchor="middle">Deploy</text><text x="1080" y="144" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="550" fill="#c5b8df" text-anchor="middle">Vercel</text></g><text x="901" y="191" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="600" fill="#bfaee0" text-anchor="middle">Do código à publicação</text>
+</g><rect x="1" y="1" width="1198" height="234" rx="17" fill="none" stroke="#d2bff9" stroke-opacity=".37" stroke-width="2"/>
+</svg>

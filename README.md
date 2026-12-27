@@ -1,54 +1,105 @@
 <a href="https://portfolio-oficial-three.vercel.app"><img src="assets/luis-diogo.svg" width="100%" alt="Luís Diogo — Engenharia Informática. Da ideia ao código e ao produto."></a>
 
-Estudo **Engenharia Informática na Universidade da Madeira**. Gosto de transformar ideias em aplicações úteis, desde a interface e a lógica de negócio até às APIs e à persistência dos dados. Tenho especial interesse em desenvolvimento full-stack, inteligência artificial e na criação de produtos digitais.
+Estudo **Engenharia Informática na Universidade da Madeira**. Gosto de transformar ideias em aplicações úteis e perceber como todas as partes de um sistema se ligam: a interface, a lógica de negócio, as APIs e as bases de dados.
 
-**[Visitar o meu portefólio](https://portfolio-oficial-three.vercel.app)** · [Contactar-me através do portefólio](https://portfolio-oficial-three.vercel.app/#contacto)
+Interesso-me especialmente por desenvolvimento full-stack, inteligência artificial e criação de produtos digitais. Neste perfil reúno projetos pessoais e trabalhos académicos que refletem o que estou a aprender e a construir.
+
+**[Portefólio pessoal](https://portfolio-oficial-three.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/lu%C3%ADs-sousa-a10a863b5/) · [Contacto](https://portfolio-oficial-three.vercel.app/#contacto)
 
 ## Projetos pessoais
 
-<img src="assets/fittrack.svg" width="100%" alt="FitTrack — ilustração animada de treino e progressão, sem dados reais.">
+### FitTrack
 
-**FitTrack** — aplicação de acompanhamento de treinos e evolução física, pensada para utilização no ginásio através do iPhone. Permite organizar exercícios e registar séries, repetições, cargas e descansos, consultar o histórico de treinos e acompanhar a progressão. O desenvolvimento inclui uma PWA com funcionamento offline e testes automatizados.
+<img src="assets/fittrack.svg" width="100%" alt="FitTrack — animação de repetições, temporizador e registo de séries.">
 
-**Tecnologias:** Next.js, TypeScript, FastAPI, PostgreSQL, IndexedDB, Docker
+Aplicação pessoal de acompanhamento de treinos e progressão física, pensada para o iPhone. Permite organizar exercícios e sessões, registar séries, repetições, cargas e descansos e consultar o histórico de treinos.
 
-*Em desenvolvimento · Piloto privado · Código privado*
+- **O que exploro:** arquitetura full-stack, PWA, funcionamento offline e testes automatizados.
+- **Tecnologias:** Next.js, TypeScript, FastAPI, PostgreSQL, IndexedDB, Docker.
+- **Estado:** em desenvolvimento, piloto privado. O código e os dados permanecem privados.
 
-<img src="assets/madeira-guide.svg" width="100%" alt="Madeira Tourist Guide — ilustração animada de um roteiro conceptual.">
+### Madeira Tourist Guide
 
-**Madeira Tourist Guide** — planeador turístico que ajuda os visitantes da Madeira a criar roteiros personalizados de acordo com a duração da viagem, os seus interesses e o transporte disponível. O protótipo suporta cinco idiomas e é desenvolvido em colaboração com [Rodrigo Abreu](https://github.com/rodrigoabreu970).
+<img src="assets/madeira-guide.svg" width="100%" alt="Madeira Tourist Guide — animação conceptual de um percurso turístico na Madeira.">
 
-**Tecnologias:** JavaScript, HTML, CSS, Docker
+Planeador turístico que ajuda os visitantes a criar itinerários personalizados de acordo com a duração da viagem, os seus interesses e o transporte disponível. O protótipo suporta cinco idiomas.
 
-*Em desenvolvimento · Código privado*
+- **Colaboração:** desenvolvido com [Rodrigo Abreu](https://github.com/rodrigoabreu970).
+- **Tecnologias:** JavaScript, HTML, CSS, Docker.
+- **Estado:** em desenvolvimento. Código privado.
 
 ### Portefólio pessoal
 
-Site onde apresento o meu percurso, competências e projetos. Desenvolvido com uma interface em Next.js e uma API de contacto em FastAPI integrada com a Resend.
+<a href="https://portfolio-oficial-three.vercel.app"><img src="assets/portfolio.svg" width="100%" alt="Portefólio pessoal — animação da compilação e publicação de uma aplicação Next.js na Vercel."></a>
 
-**Tecnologias:** Next.js, React, TypeScript, Tailwind CSS, Python, FastAPI
+Site onde apresento o meu percurso, competências e projetos. A interface é responsiva, inclui temas claro e escuro, animações próprias e uma estrutura de conteúdo preparada para evoluir com novos projetos.
 
-[Visitar o site](https://portfolio-oficial-three.vercel.app) · [Código](https://github.com/luisdiogo15/portfolio-oficial)
+- **Tecnologias:** Next.js, React, TypeScript, CSS, Vercel.
+- **Ligações:** [Visitar o site](https://portfolio-oficial-three.vercel.app) · [Código-fonte](https://github.com/luisdiogo15/portfolio-oficial).
 
 ## Projetos da universidade
 
-<a href="https://github.com/luisdiogo15/projeto_poo_1"><img src="https://raw.githubusercontent.com/luisdiogo15/projeto_poo_1/main/images/menuimage.png" alt="Menu original do jogo Agentes ZIG & ZAG" width="100%"></a>
+### Agentes ZIG & ZAG
 
-| Projeto | Descrição | Tecnologias |
-| --- | --- | --- |
-| [Agentes ZIG & ZAG](https://github.com/luisdiogo15/projeto_poo_1) | Jogo de plataformas cooperativo local, com três níveis e mecânicas baseadas na cooperação entre jogadores. | Java, Greenfoot |
-| [SuperEDA](https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA) | Simulador de supermercado em grupo. Trabalhei na simulação por ciclos, registo de vendas em árvores de pesquisa binária e controlo do programa. | C++, listas ligadas, BST |
-| [EDA FC](https://github.com/luisdiogo15/EDA_Cpp) | Simulador de gestão de um clube de futebol em grupo. Trabalhei nas estruturas de dados, operações sobre arrays dinâmicos e funções auxiliares. | C++, arrays dinâmicos |
-| Simulador de Aeroporto | Projeto em grupo de simulação das operações de um aeroporto: aviões, voos, pistas e portas de embarque. Código privado. | Java, POO |
-| Gestão de clínica pediátrica | Aplicação web académica em grupo para gerir registos e avaliações, com base de dados relacional. Código privado. | PHP, MariaDB, Docker |
+<a href="https://github.com/luisdiogo15/projeto_poo_1"><img src="assets/zig-zag.svg" width="100%" alt="ZIG & ZAG — animação da sincronização dos dois agentes nos terminais."></a>
+
+Jogo de plataformas cooperativo local, com três níveis e mecânicas de movimento, salto, gravidade, progressão e gestão de vidas. A cooperação é essencial para ultrapassar obstáculos e completar os objetivos.
+
+- **Tecnologias:** Java, Greenfoot, programação orientada a objetos.
+- **Código:** [Repositório público](https://github.com/luisdiogo15/projeto_poo_1).
+
+### SuperEDA
+
+<a href="https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA"><img src="assets/supereda.svg" width="100%" alt="SuperEDA — animação conceptual da inserção de um valor numa árvore binária de pesquisa."></a>
+
+Simulador de supermercado em grupo, com gestão de stock, armazém, setores, campanhas e vendas. Trabalhei na simulação por ciclos, registo de vendas em árvores de pesquisa binária e controlo do programa.
+
+- **Tecnologias:** C++, listas ligadas, árvores BST, ficheiros.
+- **Código:** [Repositório público](https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA).
+
+### EDA FC
+
+<a href="https://github.com/luisdiogo15/EDA_Cpp"><img src="assets/eda-fc.svg" width="100%" alt="EDA FC — animação conceptual de uma troca de jogadores entre suplentes e titulares."></a>
+
+Simulador de gestão de um clube de futebol, com plantel, táticas, jornadas, treino e transferências. Trabalhei nas estruturas de dados, operações sobre arrays dinâmicos e funções auxiliares.
+
+- **Tecnologias:** C++, arrays dinâmicos, ficheiros.
+- **Código:** [Repositório público](https://github.com/luisdiogo15/EDA_Cpp).
+
+### Simulador de Aeroporto
+
+<img src="assets/airport.svg" width="100%" alt="Simulador de Aeroporto — animação das etapas de uma operação aeroportuária.">
+
+Projeto académico de programação orientada a objetos que simula aviões, voos, pistas e portas de embarque. O foco está na organização das entidades, na gestão de recursos e nas regras de simulação.
+
+- **Tecnologias:** Java, POO.
+- **Estado:** projeto em grupo, repositório privado.
+
+### Gestão de clínica pediátrica
+
+<img src="assets/clinic.svg" width="100%" alt="Gestão de clínica — animação conceptual das relações entre crianças, subitens de avaliação e valores, sem dados reais.">
+
+Aplicação web académica em grupo para gerir registos e avaliações de uma clínica pediátrica, organizando crianças, itens, subitens de avaliação e valores numa base de dados relacional.
+
+- **Tecnologias:** PHP, MariaDB, SQL, Docker.
+- **Estado:** projeto em grupo, repositório privado.
+
+> As ilustrações são originais e conceptuais: representam funcionalidades e conceitos técnicos dos projetos, não capturas de ecrã nem dados reais.
 
 ## Competências técnicas
 
-| Área | Tecnologias |
+| Área | Tecnologias e conceitos |
 | --- | --- |
 | Linguagens | Python, Java, C++, JavaScript, TypeScript, PHP, SQL |
 | Desenvolvimento web | HTML, CSS, React, Next.js, Tailwind CSS, FastAPI |
 | Bases de dados e armazenamento | PostgreSQL, MariaDB, IndexedDB |
-| Ferramentas e práticas | Git, GitHub, Docker, testes automatizados |
+| Estruturas de dados e POO | Arrays dinâmicos, listas ligadas, árvores BST, encapsulamento, abstração |
+| Ferramentas e práticas | Git, GitHub, Docker, Vercel, testes automatizados |
 
-Atualmente, estou a aprofundar a arquitetura de aplicações web, o desenvolvimento offline-first, a programação orientada a objetos e a integração de inteligência artificial em produtos.
+## O que estou a aprofundar
+
+- Arquitetura de aplicações web e desenvolvimento offline-first.
+- Programação orientada a objetos e estruturas de dados.
+- Integração de inteligência artificial em produtos digitais.
+
+Mais projetos e informações sobre o meu percurso estão disponíveis no [portefólio](https://portfolio-oficial-three.vercel.app).

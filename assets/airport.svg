@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="title desc">
+<title id="title">Simulador de Aeroporto</title><desc id="desc">Fluxo ilustrativo de etapas de operação aeroportuária: aterragem, porta, embarque e partida.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16151c"/><stop offset="1" stop-color="#233f5c"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#a4d3ff" stop-opacity=".16"/><stop offset="1" stop-color="#a4d3ff" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#a4d3ff" stroke-opacity=".07"/></pattern>
+  <clipPath id="frame"><rect x="1" y="1" width="1198" height="234" rx="17"/></clipPath>
+</defs>
+<style>
+
+.flight-stage{animation:active 7.2s infinite backwards}.flight-2{animation-delay:1.7s}.flight-3{animation-delay:3.4s}.flight-4{animation-delay:5.1s}
+.flight-progress{animation:progress 7.2s linear infinite;transform-origin:650px 195px;}
+@keyframes active{0%,9%{opacity:.38}15%,38%{opacity:1;filter:drop-shadow(0 0 6px #9dcfff)}45%,100%{opacity:.38}}
+@keyframes progress{0%{transform:scaleX(.04)}100%{transform:scaleX(1)}}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="236" fill="url(#bg)"/><ellipse cx="955" cy="110" rx="340" ry="215" fill="url(#glow)"/>
+  <rect x="612" width="588" height="236" fill="url(#grid)"/>
+  <path d="M610 28V208" stroke="#a4d3ff" stroke-opacity=".24"/>
+  <rect x="43" y="34" width="43" height="4" rx="2" fill="#a4d3ff"/>
+  <text x="42" y="94" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="38" font-weight="760" fill="#f2eef9" text-anchor="start">Simulador de Aeroporto</text>
+  <text x="43" y="142" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="550" fill="#e3dfeb" text-anchor="start">Cada operação tem uma ordem.</text>
+  <text x="43" y="190" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="600" fill="#a4d3ff" text-anchor="start">Java · POO · Simulação</text>
+  <text x="650" y="48" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="700" fill="#dceeff" text-anchor="start">Operações aeroportuárias</text><rect x="650" y="78" width="115" height="90" rx="11" fill="#253b53" stroke="#6b9bca"/><g class="flight-stage flight-1"><circle cx="707.5" cy="102" r="7" fill="#a4d3ff" /><text x="707.5" y="137" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="650" fill="#e1f1ff" text-anchor="middle">Aterragem</text></g><path d="M765 123L780 123" fill="none" stroke="#91b6d6" stroke-width="2" stroke-linecap="round" /><rect x="780" y="78" width="115" height="90" rx="11" fill="#253b53" stroke="#6b9bca"/><g class="flight-stage flight-2"><circle cx="837.5" cy="102" r="7" fill="#a4d3ff" /><text x="837.5" y="137" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="650" fill="#e1f1ff" text-anchor="middle">Porta</text></g><path d="M895 123L910 123" fill="none" stroke="#91b6d6" stroke-width="2" stroke-linecap="round" /><rect x="910" y="78" width="115" height="90" rx="11" fill="#253b53" stroke="#6b9bca"/><g class="flight-stage flight-3"><circle cx="967.5" cy="102" r="7" fill="#a4d3ff" /><text x="967.5" y="137" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="650" fill="#e1f1ff" text-anchor="middle">Embarque</text></g><path d="M1025 123L1040 123" fill="none" stroke="#91b6d6" stroke-width="2" stroke-linecap="round" /><rect x="1040" y="78" width="115" height="90" rx="11" fill="#253b53" stroke="#6b9bca"/><g class="flight-stage flight-4"><circle cx="1097.5" cy="102" r="7" fill="#a4d3ff" /><text x="1097.5" y="137" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="650" fill="#e1f1ff" text-anchor="middle">Partida</text></g><rect x="650" y="192" width="505" height="6" rx="3" fill="#4a6b8a" stroke="none"/><rect class="flight-progress" x="650" y="192" width="505" height="6" rx="3" fill="#a4d3ff"/>
+</g><rect x="1" y="1" width="1198" height="234" rx="17" fill="none" stroke="#a4d3ff" stroke-opacity=".37" stroke-width="2"/>
+</svg>
