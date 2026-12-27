@@ -96,10 +96,14 @@ Aplicação web académica em grupo para gerir registos e avaliações de uma cl
 | Estruturas de dados e POO | Arrays dinâmicos, listas ligadas, árvores BST, encapsulamento, abstração |
 | Ferramentas e práticas | Git, GitHub, Docker, Vercel, testes automatizados |
 
-## O que estou a aprofundar
+## O que estou a aprender e a explorar
 
-- Arquitetura de aplicações web e desenvolvimento offline-first.
-- Programação orientada a objetos e estruturas de dados.
-- Integração de inteligência artificial em produtos digitais.
+Gosto de perceber como funcionam as tecnologias para além do código, através de estudo e exemplos práticos.
+
+- **Desenvolvimento web:** arquitetura de aplicações, funcionamento offline, APIs e webhooks.
+- **Fundamentos de programação:** programação orientada a objetos, estruturas de dados e algoritmos.
+- **Inteligência artificial:** integração de modelos, MCP e pesquisa de informação com RAG.
+- **Backend e infraestrutura:** caching, filas de mensagens, observabilidade e CI/CD.
+- **Blockchain:** fundamentos, mecanismos de consenso e contratos inteligentes.
 
 Mais projetos e informações sobre o meu percurso estão disponíveis no [portefólio](https://portfolio-oficial-three.vercel.app).
