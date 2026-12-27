@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Luís Diogo — Engenharia Informática</title>
+  <desc id="desc">Cabeçalho de perfil com um percurso animado da ideia ao código e ao produto.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10101b"/><stop offset="1" stop-color="#211735"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#d8b4fe"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#8b5cf6" stop-opacity=".28"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ad95f5" stroke-opacity=".10"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="298" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .route { stroke-dasharray:10 12; animation: flow 3.8s linear infinite; }
+    .halo { animation: pulse 3.8s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+    .node2 .halo { animation-delay:1.15s; } .node3 .halo { animation-delay:2.3s; }
+    .intro { animation: enter .85s ease-out both; }
+    .tagline { animation: enter .85s .16s ease-out both; }
+    @keyframes flow { to { stroke-dashoffset:-88; } }
+    @keyframes pulse { 0%,100% { opacity:.15; transform:scale(.94); } 35% { opacity:.7; transform:scale(1.09); } 65% { opacity:.15; } }
+    @keyframes enter { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+    @media(prefers-reduced-motion:reduce) { .route,.halo,.intro,.tagline { animation:none; } .halo { opacity:.25; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <ellipse cx="978" cy="142" rx="336" ry="252" fill="url(#glow)"/>
+    <rect x="650" y="0" width="550" height="300" fill="url(#grid)"/>
+    <path d="M650 0V300" stroke="#bca7ff" stroke-opacity=".11"/>
+    <rect x="50" y="53" width="44" height="5" rx="2.5" fill="#c4b5fd"/>
+    <text class="intro" x="48" y="128" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="68" font-weight="750" letter-spacing="-2.4" fill="#f8f6ff">Luís Diogo</text>
+    <text class="tagline" x="51" y="174" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" fill="#e1d8f8">Engenharia Informática · UMa</text>
+    <text x="52" y="231" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="19" letter-spacing="1.2" fill="#c4b5fd">SOFTWARE / FULL-STACK / IA</text>
+    <g fill="none" stroke="#a78bfa">
+      <path d="M808 135H899 M971 135H1062" stroke-width="2" opacity=".23"/>
+      <path class="route" d="M808 135H899 M971 135H1062" stroke="#d8b4fe" stroke-width="3" stroke-linecap="round"/>
+      <path d="m885 129 7 6-7 6m163-12 7 6-7 6" stroke="#c4b5fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g class="node1">
+      <circle class="halo" cx="771" cy="135" r="44" fill="#a78bfa" opacity=".25"/>
+      <rect x="735" y="99" width="72" height="72" rx="19" fill="#211c35" stroke="#a78bfa" stroke-width="1.5"/>
+      <path d="M771 115c-10 0-17 8-17 17 0 7 4 11 8 15 2 2 3 4 3 7h12c0-3 1-5 3-7 4-4 8-8 8-15 0-9-7-17-17-17z M765 159h12" fill="none" stroke="#e9ddff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="771" y="207" text-anchor="middle" fill="#ddd4f8" font-family="ui-monospace, monospace" font-size="17">IDEIA</text>
+    </g>
+    <g class="node2">
+      <circle class="halo" cx="935" cy="135" r="44" fill="#a78bfa" opacity=".25"/>
+      <rect x="899" y="99" width="72" height="72" rx="19" fill="#251c3b" stroke="#a78bfa" stroke-width="1.5"/>
+      <path d="m926 125-11 10 11 10m18-20 11 10-11 10m-5-26-8 32" fill="none" stroke="#e9ddff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="935" y="207" text-anchor="middle" fill="#ddd4f8" font-family="ui-monospace, monospace" font-size="17">CÓDIGO</text>
+    </g>
+    <g class="node3">
+      <circle class="halo" cx="1099" cy="135" r="44" fill="#a78bfa" opacity=".25"/>
+      <rect x="1063" y="99" width="72" height="72" rx="19" fill="#291d3e" stroke="#a78bfa" stroke-width="1.5"/>
+      <rect x="1083" y="117" width="32" height="37" rx="5" fill="none" stroke="#e9ddff" stroke-width="3"/>
+      <path d="M1090 136l6 6 12-14" fill="none" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="1099" y="207" text-anchor="middle" fill="#ddd4f8" font-family="ui-monospace, monospace" font-size="17">PRODUTO</text>
+    </g>
+    <path d="M0 299H1200" stroke="url(#accent)" stroke-width="3"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="298" rx="22" fill="none" stroke="#a78bfa" stroke-opacity=".28" stroke-width="2"/>
+</svg>
