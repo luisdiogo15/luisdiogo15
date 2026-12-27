@@ -1,4 +1,4 @@
-# Olá, sou o Luís Diogo
+<a href="https://portfolio-oficial-three.vercel.app"><img src="assets/luis-diogo.svg" width="100%" alt="Luís Diogo — Engenharia Informática. Da ideia ao código e ao produto."></a>
 
 Estudo **Engenharia Informática na Universidade da Madeira**. Gosto de transformar ideias em aplicações úteis, desde a interface e a lógica de negócio até às APIs e à persistência dos dados. Tenho especial interesse em desenvolvimento full-stack, inteligência artificial e na criação de produtos digitais.
 
@@ -6,17 +6,17 @@ Estudo **Engenharia Informática na Universidade da Madeira**. Gosto de transfor
 
 ## Projetos pessoais
 
-### FitTrack
+<img src="assets/fittrack.svg" width="100%" alt="FitTrack — ilustração animada de treino e progressão, sem dados reais.">
 
-Aplicação de acompanhamento de treinos e evolução física, pensada para utilização no ginásio através do iPhone. Permite organizar exercícios e registar séries, repetições, cargas e descansos, consultar o histórico de treinos e acompanhar a progressão. O desenvolvimento inclui uma PWA com funcionamento offline e testes automatizados.
+**FitTrack** — aplicação de acompanhamento de treinos e evolução física, pensada para utilização no ginásio através do iPhone. Permite organizar exercícios e registar séries, repetições, cargas e descansos, consultar o histórico de treinos e acompanhar a progressão. O desenvolvimento inclui uma PWA com funcionamento offline e testes automatizados.
 
 **Tecnologias:** Next.js, TypeScript, FastAPI, PostgreSQL, IndexedDB, Docker
 
 *Em desenvolvimento · Piloto privado · Código privado*
 
-### Madeira Tourist Guide
+<img src="assets/madeira-guide.svg" width="100%" alt="Madeira Tourist Guide — ilustração animada de um roteiro conceptual.">
 
-Planeador turístico que ajuda os visitantes da Madeira a criar roteiros personalizados de acordo com a duração da viagem, os seus interesses e o transporte disponível. O protótipo suporta cinco idiomas e é desenvolvido em colaboração com [Rodrigo Abreu](https://github.com/rodrigoabreu970).
+**Madeira Tourist Guide** — planeador turístico que ajuda os visitantes da Madeira a criar roteiros personalizados de acordo com a duração da viagem, os seus interesses e o transporte disponível. O protótipo suporta cinco idiomas e é desenvolvido em colaboração com [Rodrigo Abreu](https://github.com/rodrigoabreu970).
 
 **Tecnologias:** JavaScript, HTML, CSS, Docker
 
@@ -31,6 +31,8 @@ Site onde apresento o meu percurso, competências e projetos. Desenvolvido com u
 [Visitar o site](https://portfolio-oficial-three.vercel.app) · [Código](https://github.com/luisdiogo15/portfolio-oficial)
 
 ## Projetos da universidade
+
+<a href="https://github.com/luisdiogo15/projeto_poo_1"><img src="https://raw.githubusercontent.com/luisdiogo15/projeto_poo_1/main/images/menuimage.png" alt="Menu original do jogo Agentes ZIG & ZAG" width="100%"></a>
 
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
