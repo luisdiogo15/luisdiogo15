@@ -3,7 +3,7 @@
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16151c"/><stop offset="1" stop-color="#18423a"/></linearGradient>
   <radialGradient id="glow"><stop stop-color="#8de0bc" stop-opacity=".16"/><stop offset="1" stop-color="#8de0bc" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#8de0bc" stroke-opacity=".07"/></pattern>
+  <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#8de0bc" stroke-opacity=".035"/></pattern>
   <clipPath id="frame"><rect x="1" y="1" width="1198" height="234" rx="17"/></clipPath>
 </defs>
 <style>
@@ -14,15 +14,15 @@
 @keyframes point { 0%,10%{opacity:.35} 25%,92%{opacity:1} 100%{opacity:.35} }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-</style>
+.cloud{animation:drift 10s ease-in-out infinite}@keyframes drift{50%{transform:translateX(40px)}}</style>
 <g clip-path="url(#frame)">
   <rect width="1200" height="236" fill="url(#bg)"/><ellipse cx="955" cy="110" rx="340" ry="215" fill="url(#glow)"/>
   <rect x="612" width="588" height="236" fill="url(#grid)"/>
-  <path d="M610 28V208" stroke="#8de0bc" stroke-opacity=".24"/>
+  <g fill="#91d5ad" opacity=".10"><path d="M609 180L690 92 730 128 802 32 841 79 873 58 931 142 1007 48 1044 102 1108 29 1200 167V236H609Z"/><path d="M610 207L711 153 771 177 842 120 889 166 953 115 1021 170 1098 102 1200 192V236H610Z" opacity=".55"/></g><g class="cloud" opacity=".12" fill="#bcebd7"><ellipse cx="752" cy="53" rx="54" ry="9"/><ellipse cx="951" cy="35" rx="59" ry="7"/></g><path d="M610 28V208" stroke="#8de0bc" stroke-opacity=".12"/>
   <rect x="43" y="34" width="43" height="4" rx="2" fill="#8de0bc"/>
   <text x="42" y="94" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="38" font-weight="760" fill="#f2eef9" text-anchor="start">Madeira Tourist Guide</text>
-  <text x="43" y="142" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="550" fill="#e3dfeb" text-anchor="start">Uma ilha, vários caminhos.</text>
-  <text x="43" y="190" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="600" fill="#8de0bc" text-anchor="start">Roteiros · Natureza · Descoberta</text>
+  <text x="43" y="142" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="550" fill="#e3dfeb" text-anchor="start">Roteiros personalizados</text>
+  <text x="43" y="190" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="600" fill="#8de0bc" text-anchor="start">Madeira · Guia turístico</text>
   <g fill="none" stroke="#75c7a6" stroke-opacity=".25" stroke-width="1.7"><path d="M630 198Q695 149 742 177T834 112T922 153T1017 99T1175 183"/><path d="M630 213Q695 167 742 193T834 135T922 181T1017 127T1175 206"/><path d="M641 107Q715 26 777 104T891 57T1000 91T1154 26"/></g>
 <path d="M650 169 C700 90 744 179 797 124 S883 48 922 108 S1002 171 1052 83 1117 59 1150 59" fill="none" stroke="#52a585" stroke-opacity=".26" stroke-width="5" stroke-linecap="round"/>
 <path class="route" d="M650 169 C700 90 744 179 797 124 S883 48 922 108 S1002 171 1052 83 1117 59 1150 59" pathLength="1" fill="none" stroke="#8de0bc" stroke-width="4" stroke-linecap="round" stroke-dasharray="1"/>

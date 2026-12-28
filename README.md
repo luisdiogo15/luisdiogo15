@@ -1,4 +1,4 @@
-<a href="https://portfolio-oficial-three.vercel.app"><img src="assets/luis-diogo.svg" width="100%" alt="Luís Diogo — Engenharia Informática. Da ideia ao código e ao produto."></a>
+<a href="https://portfolio-oficial-three.vercel.app"><img src="assets/luis-diogo.svg" width="100%" alt="Luís Diogo — Engenharia Informática e monograma LD animado."></a>
 
 Estudo **Engenharia Informática na Universidade da Madeira**. Gosto de transformar ideias em aplicações úteis e perceber como todas as partes de um sistema se ligam: a interface, a lógica de negócio, as APIs e as bases de dados.
 
@@ -30,7 +30,7 @@ Planeador turístico que ajuda os visitantes a criar itinerários personalizados
 
 ### Portefólio pessoal
 
-<a href="https://portfolio-oficial-three.vercel.app"><img src="assets/portfolio.svg" width="100%" alt="Portefólio pessoal — animação da compilação e publicação de uma aplicação Next.js na Vercel."></a>
+<a href="https://portfolio-oficial-three.vercel.app"><img src="assets/portfolio.svg" width="100%" alt="Luís Diogo — Portefólio pessoal, com composição editorial animada."></a>
 
 Site onde apresento o meu percurso, competências e projetos. A interface é responsiva, inclui temas claro e escuro, animações próprias e uma estrutura de conteúdo preparada para evoluir com novos projetos.
 
@@ -59,7 +59,7 @@ Simulador de supermercado em grupo, com gestão de stock, armazém, setores, cam
 
 ### EDA FC
 
-<a href="https://github.com/luisdiogo15/EDA_Cpp"><img src="assets/eda-fc.svg" width="100%" alt="EDA FC — animação conceptual de uma troca de jogadores entre suplentes e titulares."></a>
+<a href="https://github.com/luisdiogo15/EDA_Cpp"><img src="assets/eda-fc.svg" width="100%" alt="EDA FC — animação conceptual da formação, circulação de bola e substituição."></a>
 
 Simulador de gestão de um clube de futebol, com plantel, táticas, jornadas, treino e transferências. Trabalhei nas estruturas de dados, operações sobre arrays dinâmicos e funções auxiliares.
 
@@ -77,7 +77,7 @@ Projeto académico de programação orientada a objetos que simula aviões, voos
 
 ### Gestão de clínica pediátrica
 
-<img src="assets/clinic.svg" width="100%" alt="Gestão de clínica — animação conceptual das relações entre crianças, subitens de avaliação e valores, sem dados reais.">
+<img src="assets/clinic.svg" width="100%" alt="Gestão de clínica — animação conceptual da transferência de dados entre entidades, sem dados reais.">
 
 Aplicação web académica em grupo para gerir registos e avaliações de uma clínica pediátrica, organizando crianças, itens, subitens de avaliação e valores numa base de dados relacional.
 

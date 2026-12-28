@@ -1,7 +1,14 @@
-"""Generate the original animated illustrations used in the profile README.
+"""Gerador histórico dos banners da primeira versão.
 
-Run from the repository root with Python 3; no dependencies or external assets.
+Os SVGs aprovados atualmente são editados diretamente em assets/.
+Este script só deve ser executado para regenerar deliberadamente a versão antiga:
+    python3 scripts/generate-project-art.py --legacy
 """
+import sys
+
+if "--legacy" not in sys.argv:
+    raise SystemExit("Os banners atuais são os SVGs editáveis em assets/. Use --legacy apenas para restaurar a versão antiga.")
+
 from pathlib import Path
 from html import escape
 

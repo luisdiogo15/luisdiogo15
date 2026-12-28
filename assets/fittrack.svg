@@ -3,7 +3,7 @@
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16151c"/><stop offset="1" stop-color="#302343"/></linearGradient>
   <radialGradient id="glow"><stop stop-color="#c3a9ff" stop-opacity=".16"/><stop offset="1" stop-color="#c3a9ff" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#c3a9ff" stroke-opacity=".07"/></pattern>
+  <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#c3a9ff" stroke-opacity=".035"/></pattern>
   <clipPath id="frame"><rect x="1" y="1" width="1198" height="234" rx="17"/></clipPath>
 </defs>
 <style>
@@ -21,11 +21,11 @@
 <g clip-path="url(#frame)">
   <rect width="1200" height="236" fill="url(#bg)"/><ellipse cx="955" cy="110" rx="340" ry="215" fill="url(#glow)"/>
   <rect x="612" width="588" height="236" fill="url(#grid)"/>
-  <path d="M610 28V208" stroke="#c3a9ff" stroke-opacity=".24"/>
+  <g opacity=".10" fill="none" stroke="#decaff" stroke-width="2"><path d="M644 200L692 166 731 179 789 120 829 138 899 78 953 94 1017 42 1102 63 1190 10"/><path d="M644 215L692 181 731 194 789 135 829 153 899 93 953 109 1017 57 1102 78 1190 25"/></g><g opacity=".09" fill="#d7beff" transform="translate(1078 94) rotate(-23)"><rect x="-114" y="-8" width="228" height="16" rx="4"/><rect x="-105" y="-51" width="30" height="102" rx="9"/><rect x="-71" y="-60" width="30" height="120" rx="9"/><rect x="41" y="-60" width="30" height="120" rx="9"/><rect x="75" y="-51" width="30" height="102" rx="9"/></g><path d="M610 28V208" stroke="#c3a9ff" stroke-opacity=".12"/>
   <rect x="43" y="34" width="43" height="4" rx="2" fill="#c3a9ff"/>
   <text x="42" y="94" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="42" font-weight="760" fill="#f2eef9" text-anchor="start">FitTrack</text>
-  <text x="43" y="142" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="550" fill="#e3dfeb" text-anchor="start">Cada série conta.</text>
-  <text x="43" y="190" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="600" fill="#c3a9ff" text-anchor="start">Treino · Registo · Descanso</text>
+  <text x="43" y="142" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="550" fill="#e3dfeb" text-anchor="start">Treinos e progressão</text>
+  <text x="43" y="190" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="600" fill="#c3a9ff" text-anchor="start">Séries · Repetições · Descanso</text>
   <circle cx="760" cy="118" r="78" fill="#241d34" stroke="#785ba8"/>
 <circle cx="760" cy="118" r="66" fill="none" stroke="#d5bdff" stroke-opacity=".20" stroke-width="4"/>
 <circle class="timer" cx="760" cy="118" r="66" fill="none" stroke="#c3a9ff" stroke-width="4" pathLength="1" stroke-dasharray=".74 .26" stroke-linecap="round" transform="rotate(-90 760 118)"/>
