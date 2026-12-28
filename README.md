@@ -1,109 +1,124 @@
-<a href="https://portfolio-oficial-three.vercel.app"><img src="assets/luis-diogo.svg" width="100%" alt="Luís Diogo — Engenharia Informática e monograma LD animado."></a>
+<a href="https://portfolio-oficial-three.vercel.app"><img src="assets/luis-diogo.svg" width="100%" alt="Luís Diogo — Computer Engineering and animated LD monogram."></a>
 
-Estudo **Engenharia Informática na Universidade da Madeira**. Gosto de transformar ideias em aplicações úteis e perceber como todas as partes de um sistema se ligam: a interface, a lógica de negócio, as APIs e as bases de dados.
+I'm a **Computer Engineering student at the University of Madeira**. I enjoy turning ideas into useful applications and understanding how the different parts of a system fit together, from the interface and business logic to APIs and databases.
 
-Interesso-me especialmente por desenvolvimento full-stack, inteligência artificial e criação de produtos digitais. Neste perfil reúno projetos pessoais e trabalhos académicos que refletem o que estou a aprender e a construir.
+I'm interested in full-stack development, artificial intelligence and digital products. This profile brings together personal and academic projects that reflect what I'm learning and building.
 
-**[Portefólio pessoal](https://portfolio-oficial-three.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/lu%C3%ADs-sousa-a10a863b5/) · [Contacto](https://portfolio-oficial-three.vercel.app/#contacto)
+**[Personal portfolio](https://portfolio-oficial-three.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/lu%C3%ADs-sousa-a10a863b5/) · [Contact](https://portfolio-oficial-three.vercel.app/#contacto)
 
-## Projetos pessoais
+## Personal projects
 
 ### FitTrack
 
-<img src="assets/fittrack.svg" width="100%" alt="FitTrack — registo de séries, repetições e carga com confirmações animadas; exemplo fictício.">
+<img src="assets/fittrack.svg" width="100%" alt="FitTrack — logging sets, reps and weights with animated confirmations; fictional example.">
 
-Aplicação pessoal de acompanhamento de treinos e progressão física, pensada para o iPhone. Permite organizar exercícios e sessões, registar séries, repetições, cargas e descansos e consultar o histórico de treinos.
+A personal workout and progress tracker designed for iPhone. It helps organise exercises and workout sessions, log sets, reps, weights and rest periods, and review training history.
 
-- **O que exploro:** arquitetura full-stack, PWA, funcionamento offline e testes automatizados.
-- **Tecnologias:** Next.js, TypeScript, FastAPI, PostgreSQL, IndexedDB, Docker.
-- **Estado:** em desenvolvimento, piloto privado. O código e os dados permanecem privados.
+- **What I'm exploring:** full-stack architecture, PWA, offline functionality and automated testing.
+- **Technologies:** Next.js, TypeScript, FastAPI, PostgreSQL, IndexedDB, Docker.
+- **Status:** in development, private pilot. Source code and data remain private.
 
 ### Madeira Tourist Guide
 
-<img src="assets/madeira-guide.svg" width="100%" alt="Madeira Tourist Guide — animação conceptual de um percurso turístico na Madeira.">
+<img src="assets/madeira-guide.svg" width="100%" alt="Madeira Tourist Guide — conceptual animation of a travel itinerary around Madeira.">
 
-Planeador turístico que ajuda os visitantes a criar itinerários personalizados de acordo com a duração da viagem, os seus interesses e o transporte disponível. O protótipo suporta cinco idiomas.
+A travel planner that helps visitors create personalised itineraries based on the length of their trip, interests and transport options. The prototype supports five languages.
 
-- **Colaboração:** desenvolvido com [Rodrigo Abreu](https://github.com/rodrigoabreu970).
-- **Tecnologias:** JavaScript, HTML, CSS, Docker.
-- **Estado:** em desenvolvimento. Código privado.
+- **Collaboration:** developed with [Rodrigo Abreu](https://github.com/rodrigoabreu970).
+- **Technologies:** JavaScript, HTML, CSS, Docker.
+- **Status:** in development. Source code is private.
 
-### Portefólio pessoal
+### Personal portfolio
 
-<a href="https://portfolio-oficial-three.vercel.app"><img src="assets/portfolio.svg" width="100%" alt="Luís Diogo — Portefólio pessoal, com composição editorial animada."></a>
+<a href="https://portfolio-oficial-three.vercel.app"><img src="assets/portfolio.svg" width="100%" alt="Luís Diogo — personal portfolio with an animated editorial composition."></a>
 
-Site onde apresento o meu percurso, competências e projetos. A interface é responsiva, inclui temas claro e escuro, animações próprias e uma estrutura de conteúdo preparada para evoluir com novos projetos.
+A website presenting my background, skills and projects. It features a responsive interface, light and dark themes, original animations and a content structure designed to grow with new projects.
 
-- **Tecnologias:** Next.js, React, TypeScript, CSS, Vercel.
-- **Ligações:** [Visitar o site](https://portfolio-oficial-three.vercel.app) · [Código-fonte](https://github.com/luisdiogo15/portfolio-oficial).
+- **Technologies:** Next.js, React, TypeScript, CSS, Vercel.
+- **Links:** [Visit the website](https://portfolio-oficial-three.vercel.app) · [Source code](https://github.com/luisdiogo15/portfolio-oficial).
 
-## Projetos da universidade
+## University projects
 
-### Agentes ZIG & ZAG
+### Agents ZIG & ZAG
 
-<a href="https://github.com/luisdiogo15/projeto_poo_1"><img src="assets/zig-zag.svg" width="100%" alt="ZIG & ZAG — animação da sincronização dos dois agentes nos terminais."></a>
+<a href="https://github.com/luisdiogo15/projeto_poo_1"><img src="assets/zig-zag.svg" width="100%" alt="ZIG & ZAG — animation of the two agents synchronising their terminals."></a>
 
-Jogo de plataformas cooperativo local, com três níveis e mecânicas de movimento, salto, gravidade, progressão e gestão de vidas. A cooperação é essencial para ultrapassar obstáculos e completar os objetivos.
+A local co-op platform game with three levels, featuring movement, jumping, gravity, level progression and life management. Teamwork is essential to overcome obstacles and complete the objectives.
 
-- **Tecnologias:** Java, Greenfoot, programação orientada a objetos.
-- **Código:** [Repositório público](https://github.com/luisdiogo15/projeto_poo_1).
+- **Technologies:** Java, Greenfoot, object-oriented programming.
+- **Source code:** [Public repository](https://github.com/luisdiogo15/projeto_poo_1).
 
 ### SuperEDA
 
-<a href="https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA"><img src="assets/supereda.svg" width="100%" alt="SuperEDA — animação conceptual da inserção de um valor numa árvore binária de pesquisa."></a>
+<a href="https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA"><img src="assets/supereda.svg" width="100%" alt="SuperEDA — conceptual animation of inserting a value into a binary search tree."></a>
 
-Simulador de supermercado em grupo, com gestão de stock, armazém, setores, campanhas e vendas. Trabalhei na simulação por ciclos, registo de vendas em árvores de pesquisa binária e controlo do programa.
+A team-built supermarket simulator for managing stock, warehouses, departments, promotions and sales. I worked on the cycle-based simulation, recording sales in binary search trees and program control.
 
-- **Tecnologias:** C++, listas ligadas, árvores BST, ficheiros.
-- **Código:** [Repositório público](https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA).
+- **Technologies:** C++, linked lists, binary search trees, files.
+- **Source code:** [Public repository](https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA).
 
 ### EDA FC
 
-<a href="https://github.com/luisdiogo15/EDA_Cpp"><img src="assets/eda-fc.svg" width="100%" alt="EDA FC — animação conceptual da formação, circulação de bola e substituição."></a>
+<a href="https://github.com/luisdiogo15/EDA_Cpp"><img src="assets/eda-fc.svg" width="100%" alt="EDA FC — conceptual animation of the line-up, ball movement and a substitution."></a>
 
-Simulador de gestão de um clube de futebol, com plantel, táticas, jornadas, treino e transferências. Trabalhei nas estruturas de dados, operações sobre arrays dinâmicos e funções auxiliares.
+A football club management simulator with squad selection, tactics, fixtures, training and transfers. I worked on data structures, dynamic array operations and utility functions.
 
-- **Tecnologias:** C++, arrays dinâmicos, ficheiros.
-- **Código:** [Repositório público](https://github.com/luisdiogo15/EDA_Cpp).
+- **Technologies:** C++, dynamic arrays, files.
+- **Source code:** [Public repository](https://github.com/luisdiogo15/EDA_Cpp).
 
-### Simulador de Aeroporto
+### Airport Simulator
 
-<img src="assets/airport.svg" width="100%" alt="Simulador de Aeroporto — animação das etapas de uma operação aeroportuária.">
+<img src="assets/airport.svg" width="100%" alt="Airport Simulator — animation of airport operation stages.">
 
-Projeto académico de programação orientada a objetos que simula aviões, voos, pistas e portas de embarque. O foco está na organização das entidades, na gestão de recursos e nas regras de simulação.
+An academic object-oriented programming project that simulates aircraft, flights, runways and boarding gates. Its focus is on organising entities, managing resources and implementing simulation rules.
 
-- **Tecnologias:** Java, POO.
-- **Estado:** projeto em grupo, repositório privado.
+- **Technologies:** Java, OOP.
+- **Status:** team project, private repository.
 
-### Gestão de clínica pediátrica
+### Paediatric Clinic Management
 
-<img src="assets/clinic.svg" width="100%" alt="Gestão de clínica — animação conceptual da transferência de dados entre entidades, sem dados reais.">
+<img src="assets/clinic.svg" width="100%" alt="Clinic management — conceptual animation of data flowing between entities, without real data.">
 
-Aplicação web académica em grupo para gerir registos e avaliações de uma clínica pediátrica, organizando crianças, itens, subitens de avaliação e valores numa base de dados relacional.
+A team-built academic web application for managing paediatric clinic records and assessments. It organises children, assessment items, subitems and values in a relational database.
 
-- **Tecnologias:** PHP, MariaDB, SQL, Docker.
-- **Estado:** projeto em grupo, repositório privado.
+- **Technologies:** PHP, MariaDB, SQL, Docker.
+- **Status:** team project, private repository.
 
-> As ilustrações são originais e conceptuais: representam funcionalidades e conceitos técnicos dos projetos, não capturas de ecrã nem dados reais.
+> The illustrations are original and conceptual: they represent project functionality and technical ideas rather than actual screenshots or real data.
 
-## Competências técnicas
+## Tech Stack
 
-| Área | Tecnologias e conceitos |
-| --- | --- |
-| Linguagens | Python, Java, C++, JavaScript, TypeScript, PHP, SQL |
-| Desenvolvimento web | HTML, CSS, React, Next.js, Tailwind CSS, FastAPI |
-| Bases de dados e armazenamento | PostgreSQL, MariaDB, IndexedDB |
-| Estruturas de dados e POO | Arrays dinâmicos, listas ligadas, árvores BST, encapsulamento, abstração |
-| Ferramentas e práticas | Git, GitHub, Docker, Vercel, testes automatizados |
+<p>
+  <img src="assets/tech-stack/python.svg" alt="Python" title="Python" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/java.svg" alt="Java" title="Java" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/cpp.svg" alt="C++" title="C++" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/javascript.svg" alt="JavaScript" title="JavaScript" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/typescript.svg" alt="TypeScript" title="TypeScript" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/php.svg" alt="PHP" title="PHP" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/html.svg" alt="HTML5" title="HTML5" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/css.svg" alt="CSS3" title="CSS3" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/react.svg" alt="React" title="React" width="36" height="36">
+</p>
+<p>
+  <img src="assets/tech-stack/nextjs.svg" alt="Next.js" title="Next.js" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/tailwind.svg" alt="Tailwind CSS" title="Tailwind CSS" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/mariadb.svg" alt="MariaDB" title="MariaDB" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/git.svg" alt="Git" title="Git" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/github.svg" alt="GitHub" title="GitHub" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/docker.svg" alt="Docker" title="Docker" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/vercel.svg" alt="Vercel" title="Vercel" width="36" height="36">
+</p>
 
-## O que estou a aprender e a explorar
+## Currently learning and exploring
 
-Gosto de perceber como funcionam as tecnologias para além do código, através de estudo e exemplos práticos.
+I enjoy understanding how technologies work beyond the code, through study and practical examples.
 
-- **Desenvolvimento web:** arquitetura de aplicações, funcionamento offline, APIs e webhooks.
-- **Fundamentos de programação:** programação orientada a objetos, estruturas de dados e algoritmos.
-- **Inteligência artificial:** integração de modelos, MCP e pesquisa de informação com RAG.
-- **Backend e infraestrutura:** caching, filas de mensagens, observabilidade e CI/CD.
-- **Blockchain:** fundamentos, mecanismos de consenso e contratos inteligentes.
+- **Web development:** application architecture, offline functionality, APIs and webhooks.
+- **Programming fundamentals:** object-oriented programming, data structures and algorithms.
+- **Artificial intelligence:** model integration, MCP and retrieval-augmented generation (RAG).
+- **Backend and infrastructure:** caching, message queues, observability and CI/CD.
+- **Blockchain:** fundamentals, consensus mechanisms and smart contracts.
 
-Mais projetos e informações sobre o meu percurso estão disponíveis no [portefólio](https://portfolio-oficial-three.vercel.app).
+More projects and information about my background are available on my [portfolio](https://portfolio-oficial-three.vercel.app).
