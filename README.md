@@ -10,7 +10,7 @@ Interesso-me especialmente por desenvolvimento full-stack, inteligência artific
 
 ### FitTrack
 
-<img src="assets/fittrack.svg" width="100%" alt="FitTrack — animação de repetições, temporizador e registo de séries.">
+<img src="assets/fittrack.svg" width="100%" alt="FitTrack — registo de séries, repetições e carga com confirmações animadas; exemplo fictício.">
 
 Aplicação pessoal de acompanhamento de treinos e progressão física, pensada para o iPhone. Permite organizar exercícios e sessões, registar séries, repetições, cargas e descansos e consultar o histórico de treinos.
 
