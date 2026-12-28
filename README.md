@@ -6,7 +6,32 @@ I'm interested in full-stack development, artificial intelligence and digital pr
 
 **[Personal portfolio](https://portfolio-oficial-three.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/lu%C3%ADs-sousa-a10a863b5/) · [Contact](https://portfolio-oficial-three.vercel.app/#contacto)
 
-## Personal projects
+## Tech Stack
+
+<p>
+  <img src="assets/tech-stack/python.svg" alt="Python" title="Python" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/java.svg" alt="Java" title="Java" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/cpp.svg" alt="C++" title="C++" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/javascript.svg" alt="JavaScript" title="JavaScript" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/typescript.svg" alt="TypeScript" title="TypeScript" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/php.svg" alt="PHP" title="PHP" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/html.svg" alt="HTML5" title="HTML5" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/css.svg" alt="CSS3" title="CSS3" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/react.svg" alt="React" title="React" width="36" height="36">
+</p>
+<p>
+  <img src="assets/tech-stack/nextjs.svg" alt="Next.js" title="Next.js" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/tailwind.svg" alt="Tailwind CSS" title="Tailwind CSS" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/mariadb.svg" alt="MariaDB" title="MariaDB" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/git.svg" alt="Git" title="Git" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/github.svg" alt="GitHub" title="GitHub" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/docker.svg" alt="Docker" title="Docker" width="36" height="36"> &nbsp;
+  <img src="assets/tech-stack/vercel.svg" alt="Vercel" title="Vercel" width="36" height="36">
+</p>
+
+## Featured Projects
 
 ### FitTrack
 
@@ -16,7 +41,6 @@ A personal workout and progress tracker designed for iPhone. It helps organise e
 
 - **What I'm exploring:** full-stack architecture, PWA, offline functionality and automated testing.
 - **Technologies:** Next.js, TypeScript, FastAPI, PostgreSQL, IndexedDB, Docker.
-- **Status:** in development, private pilot. Source code and data remain private.
 
 ### Madeira Tourist Guide
 
@@ -26,7 +50,6 @@ A travel planner that helps visitors create personalised itineraries based on th
 
 - **Collaboration:** developed with [Rodrigo Abreu](https://github.com/rodrigoabreu970).
 - **Technologies:** JavaScript, HTML, CSS, Docker.
-- **Status:** in development. Source code is private.
 
 ### Personal portfolio
 
@@ -37,7 +60,13 @@ A website presenting my background, skills and projects. It features a responsiv
 - **Technologies:** Next.js, React, TypeScript, CSS, Vercel.
 - **Links:** [Visit the website](https://portfolio-oficial-three.vercel.app) · [Source code](https://github.com/luisdiogo15/portfolio-oficial).
 
-## University projects
+## In Development
+
+**FitTrack** — In development · Private pilot. Source code and data remain private.
+
+**Madeira Tourist Guide** — In development · Private repository. Developed with [Rodrigo Abreu](https://github.com/rodrigoabreu970).
+
+## University Projects
 
 ### Agents ZIG & ZAG
 
@@ -86,32 +115,7 @@ A team-built academic web application for managing paediatric clinic records and
 
 > The illustrations are original and conceptual: they represent project functionality and technical ideas rather than actual screenshots or real data.
 
-## Tech Stack
-
-<p>
-  <img src="assets/tech-stack/python.svg" alt="Python" title="Python" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/java.svg" alt="Java" title="Java" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/cpp.svg" alt="C++" title="C++" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/javascript.svg" alt="JavaScript" title="JavaScript" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/typescript.svg" alt="TypeScript" title="TypeScript" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/php.svg" alt="PHP" title="PHP" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/html.svg" alt="HTML5" title="HTML5" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/css.svg" alt="CSS3" title="CSS3" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/react.svg" alt="React" title="React" width="36" height="36">
-</p>
-<p>
-  <img src="assets/tech-stack/nextjs.svg" alt="Next.js" title="Next.js" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/tailwind.svg" alt="Tailwind CSS" title="Tailwind CSS" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/mariadb.svg" alt="MariaDB" title="MariaDB" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/git.svg" alt="Git" title="Git" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/github.svg" alt="GitHub" title="GitHub" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/docker.svg" alt="Docker" title="Docker" width="36" height="36"> &nbsp;
-  <img src="assets/tech-stack/vercel.svg" alt="Vercel" title="Vercel" width="36" height="36">
-</p>
-
-## Currently learning and exploring
+## Currently Exploring
 
 I enjoy understanding how technologies work beyond the code, through study and practical examples.
 
